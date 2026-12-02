@@ -1,6 +1,6 @@
 # Podstránka Vírivky
 
-- Zadanie od Ľuba: zjednodušená podstránka podľa https://wellness-systemy.sk/virivky/ – hero, zaboxovaná modro-biela sekcia (podľa Skúseností na homepage), ponuka víriviek iba so značkou KingSpas a bez preklikov na detail, komerčné vírivky s fotkou, Sanus per aquam s preklikom na Radíme vám (blog príde neskôr), realizované projekty ako na homepage, pätička.
+- Zadanie od Ľuba: zjednodušená podstránka podľa https://wellness-systemy.sk/virivky/ – hero, modro-biela sekcia cez celú šírku ako vrstvené plochy, ktoré zasahujú do hero aj do ponuky pod ňou (`sp-split-intro`), ponuka víriviek iba so značkou KingSpas a bez preklikov na detail, komerčné vírivky s fotkou, Sanus per aquam s preklikom na Radíme vám (blog príde neskôr), realizované projekty ako na homepage, pätička.
 - Autor: Claude
 - Vetva: `claude/virivky`
 

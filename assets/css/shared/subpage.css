@@ -194,6 +194,15 @@
 .subpage .sp-logos img{display:block;width:100%;height:auto;mix-blend-mode:multiply;filter:grayscale(1);opacity:.65;transition:filter .3s,opacity .3s}
 .subpage .sp-logos li:hover img{filter:none;opacity:1}
 
+/* ---------- Úvod podstránky ako vrstvené plochy cez celú šírku (Vírivky) ---------- */
+.subpage .sp-hero:has(+.sp-split){padding-bottom:calc(72px + 112px)}
+.subpage .sp-split+.sp-band{padding-top:calc(clamp(80px,8vw,128px) + 96px)}
+.subpage .sp-split-intro .sp-split-light h2{font-family:var(--heading);font-weight:400;font-size:clamp(28px,2.4vw,40px);line-height:1.1;letter-spacing:-.02em;color:#0b2540}
+.subpage .sp-split-intro .sp-split-light h2:after{content:'';display:block;width:52px;height:1px;margin-top:20px;background:var(--stone)}
+.subpage .sp-split-intro .sp-split-light p{margin-top:16px;font-size:17px}
+.subpage .sp-split-intro .sp-split-card p{font-size:17px;line-height:1.7}
+@media(max-width:900px){.subpage .sp-hero:has(+.sp-split){padding-bottom:120px}.subpage .sp-split+.sp-band{padding-top:110px}}
+
 /* ---------- Zaboxovaný modro-biely úvod (podľa sekcie Skúsenosti na homepage) ---------- */
 .subpage .sp-duo-band{padding:clamp(72px,7vw,110px) var(--sub-gutter);background-color:var(--sub-deep);background-image:url("../../images/shared/wave-texture.svg");background-size:cover;background-position:center}
 .subpage .sp-duo{display:grid;grid-template-columns:1fr 1fr;align-items:center;max-width:var(--sub-content);margin:0 auto}
