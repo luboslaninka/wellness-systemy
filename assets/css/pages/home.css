@@ -443,3 +443,5 @@ body{background:#020e1c;background-image:none}
 .split-hero .panel .backdrop.base{opacity:1;transform:none}
 .split-hero .panel .backdrop[data-photo]{opacity:0;transform:none}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;scroll-behavior:auto!important}}
+/* Výraznejšie podfarbenie menu, najmä pod logom (čitateľnosť na svetlých fotkách). */
+.header:before{inset:0 0 -70px;background:radial-gradient(ellipse 340px 150px at 50% 30%,rgba(2,16,30,.62) 0%,rgba(2,16,30,.38) 45%,transparent 80%),linear-gradient(180deg,rgba(3,24,42,.78) 0%,rgba(3,24,42,.48) 45%,rgba(3,24,42,.14) 76%,transparent 100%)}
