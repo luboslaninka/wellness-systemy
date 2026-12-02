@@ -1,0 +1,6 @@
+.wellness-page .wellness-vizualizacie .sp-media img{aspect-ratio:auto}
+.wellness-page .wellness-visuals{list-style:none;padding:0;margin:64px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:start}
+.wellness-page .wellness-visuals a{display:block;border-radius:12px}
+.wellness-page .wellness-visuals img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 12px 28px rgba(2,14,28,.15)}
+.wellness-page .wellness-vizualizacie a:focus-visible{outline:2px solid var(--navy);outline-offset:6px}
+@media(max-width:760px){.wellness-page .wellness-visuals{grid-template-columns:1fr;gap:24px;margin-top:40px}}
