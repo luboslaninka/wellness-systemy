@@ -140,11 +140,12 @@
 
 /* ---------- Ponuka: slider cez celú šírku (vírivky / sauny) ---------- */
 /* Na homepage sa slider zasúva pod sekciu Skúsenosti rovnako ako pôvodná panoramatická fotka. */
-.subpage .experience+.sp-hero-slider{z-index:1;margin-top:-112px;height:clamp(600px,54vw,820px);background-color:var(--sub-deep);background-image:url("../../images/shared/wave-texture.svg");background-size:cover}
-/* Fotka začína až pod plávajúcimi blokmi a rámikom sekcie Skúsenosti, aby neboli odrezané hlavy. */
-.subpage .experience+.sp-hero-slider .sp-hs-slide{top:clamp(150px,13vw,190px)}
-.subpage .experience+.sp-hero-slider .sp-hs-slide img{object-position:60% 0%}
-@media(max-width:900px){.subpage .experience+.sp-hero-slider{margin-top:28px;height:560px}.subpage .experience+.sp-hero-slider .sp-hs-slide{top:0}}
+.subpage .experience+.sp-hero-slider{z-index:1;margin-top:-112px}
+/* Text v boxe nižšie a užší, aby nezakrýval tvár na fotke. */
+.subpage .experience+.sp-hero-slider .sp-hs-inner{padding-bottom:clamp(24px,2.6vw,40px)}
+.subpage .experience+.sp-hero-slider .sp-half-card{max-width:400px;gap:20px;padding:clamp(24px,2.4vw,36px)}
+.subpage .experience+.sp-hero-slider .sp-half-title{font-size:clamp(24px,2vw,32px)}
+@media(max-width:900px){.subpage .experience+.sp-hero-slider{margin-top:28px}}
 @media(max-width:540px){.subpage .experience+.sp-hero-slider{margin-top:26px}}
 .subpage .sp-hero-slider{position:relative;isolation:isolate;height:clamp(520px,48vw,720px);overflow:hidden;background:var(--sub-deep);color:#f6f2ea}
 .subpage .sp-hs-slide{position:absolute;inset:0;opacity:0;transition:opacity 1s ease}
