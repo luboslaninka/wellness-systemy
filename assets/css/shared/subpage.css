@@ -212,6 +212,11 @@
 @media(max-width:900px){.subpage .sp-split-intro .sp-split-light{padding:32px 6% 56px;margin:0}.subpage .sp-split-intro .sp-split-dark{margin:-32px 0 0 6%}.subpage .sp-split-intro .sp-split-card{padding:32px 6% 32px 28px}}
 @media(max-width:900px){.subpage .sp-hero:has(+.sp-split){padding-bottom:120px}.subpage .sp-split+.sp-band{padding-top:110px}}
 
+/* ---------- Fotografia cez celú šírku, ktorá vychádza spod vrstveného úvodu ---------- */
+.subpage .sp-photo-band{position:relative;z-index:1;height:clamp(420px,40vw,620px);overflow:hidden;background:var(--sub-deep)}
+.subpage .sp-photo-band img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 60%}
+@media(max-width:900px){.subpage .sp-photo-band{height:320px}}
+
 /* ---------- Zaboxovaný modro-biely úvod (podľa sekcie Skúsenosti na homepage) ---------- */
 .subpage .sp-duo-band{padding:clamp(72px,7vw,110px) var(--sub-gutter);background-color:var(--sub-deep);background-image:url("../../images/shared/wave-texture.svg");background-size:cover;background-position:center}
 .subpage .sp-duo{display:grid;grid-template-columns:1fr 1fr;align-items:center;max-width:var(--sub-content);margin:0 auto}
