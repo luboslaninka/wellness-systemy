@@ -9,6 +9,6 @@
 - `src/pages/virivky/index.html`, `src/partials/virivky/*.html`
 - `assets/images/virivky/*` – zo vzorového webu
 - `assets/css/shared/subpage.css` – nové spoločné prvky `sp-duo` (zaboxovaný úvod), `sp-brand`, `sp-tel`, `sp-trio`
-- Realizované projekty: `home/realizacie.html` (rovnaký blok ako na homepage)
+- Realizované projekty: `virivky/realizacie.html` – rovnaký blok ako na homepage, 9 fotiek z pôvodnej stránky víriviek (`assets/images/virivky/realizacie/`)
 
 Texty doslova zo vzoru. „Radíme vám“ je zatiaľ kotva `#`.
