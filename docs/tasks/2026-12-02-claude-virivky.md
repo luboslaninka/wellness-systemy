@@ -16,3 +16,5 @@ Texty doslova zo vzoru. „Radíme vám“ je zatiaľ kotva `#`.
 - Úvod: bloky cez celú šírku, text zarovnaný na šírku obsahu; tmavá karta so zlatým rámikom leží nad bielou plochou. CTA v ponuke: „Pozrieť ponuku“.
 
 - Hlavná fotka: dodaná fotka vírivky pri západe slnka; pôvodná hero fotka je ako pás cez celú šírku medzi úvodom a ponukou (`virivky/foto.html`, `sp-photo-band`), vychádza spod úvodu.
+
+- Výmena: hore opäť vírivka s modrým podsvietením (bez podnadpisu), pás nižšie je slnečná fotka s textom „Vírivky pre každého“ / „Do interiéru aj do záhrady, pre rodinu aj pre hotel.“ a tlačidlom Pozrieť ponuku (na sekciu Ponuka víriviek).
