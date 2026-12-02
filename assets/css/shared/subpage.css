@@ -172,6 +172,8 @@
 .subpage .sp-projects-row:after{bottom:-14%;right:-16%}
 .subpage .sp-strip{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px}
 .subpage .sp-strip li{aspect-ratio:1/1;overflow:hidden}
+.subpage .sp-strip-9{grid-template-columns:repeat(9,minmax(0,1fr))}
+@media(max-width:1100px){.subpage .sp-strip-9{grid-template-columns:repeat(5,minmax(0,1fr))}}
 .subpage .sp-strip img{display:block;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.65,.3,1)}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){.subpage .sp-strip li:hover img{transform:scale(1.06)}}
 
@@ -284,7 +286,7 @@
  .subpage .sp-band{padding:64px 6% 72px}
  .subpage .sp-copy p{font-size:16px}
  .subpage .sp-split-light{flex-direction:column;align-items:flex-start}
- .subpage .sp-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .subpage .sp-strip,.subpage .sp-strip-9{grid-template-columns:repeat(3,minmax(0,1fr))}
  .subpage .sp-hero-slider{height:560px}
  .subpage .sp-hs-inner{padding:0 5% 72px}
  .subpage .sp-hero-slider .sp-slider-btn{width:44px;height:44px;top:auto;bottom:18px;transform:none}
