@@ -194,6 +194,33 @@
 .subpage .sp-logos img{display:block;width:100%;height:auto;mix-blend-mode:multiply;filter:grayscale(1);opacity:.65;transition:filter .3s,opacity .3s}
 .subpage .sp-logos li:hover img{filter:none;opacity:1}
 
+/* ---------- Zaboxovaný modro-biely úvod (podľa sekcie Skúsenosti na homepage) ---------- */
+.subpage .sp-duo-band{padding:clamp(72px,7vw,110px) var(--sub-gutter);background-color:var(--sub-deep);background-image:url("../../images/shared/wave-texture.svg");background-size:cover;background-position:center}
+.subpage .sp-duo{display:grid;grid-template-columns:1fr 1fr;align-items:center;max-width:var(--sub-content);margin:0 auto}
+.subpage .sp-duo-light{position:relative;z-index:2;margin-right:-48px;padding:clamp(36px,3.6vw,56px);background:#fff;border-radius:3px;box-shadow:0 2px 6px rgba(0,8,20,.25),0 24px 48px -6px rgba(0,8,20,.55),0 48px 90px -10px rgba(0,8,20,.5);transform:translateY(-16px)}
+.subpage .sp-duo-light h2{font-family:var(--heading);font-weight:400;font-size:clamp(28px,2.4vw,40px);line-height:1.1;letter-spacing:-.02em;color:#0b2540}
+.subpage .sp-duo-light h2:after{content:'';display:block;width:52px;height:1px;margin-top:20px;background:var(--stone)}
+.subpage .sp-duo-light p{margin-top:18px;font-size:17px;line-height:1.65;color:#3d5266}
+.subpage .sp-duo-dark{position:relative;isolation:isolate;padding:clamp(36px,3.6vw,56px) clamp(32px,3.4vw,52px) clamp(36px,3.6vw,56px) clamp(80px,6.4vw,104px);color:#f6f2ea}
+.subpage .sp-duo-dark:before{content:'';position:absolute;inset:12px 0 0;z-index:-1;background:#08233d;border-radius:12px;box-shadow:-26px 18px 42px -12px rgba(0,8,20,.58),0 24px 38px -16px rgba(0,8,20,.5)}
+.subpage .sp-duo-frame{position:absolute;inset:0 14px 14px 40px;border-radius:12px;pointer-events:none;border:1.5px solid #d4af62}
+@supports ((mask-composite:exclude) or (-webkit-mask-composite:xor)){
+ .subpage .sp-duo-frame{border:0}
+ .subpage .sp-duo-frame:before{content:'';position:absolute;inset:0;padding:2px;border-radius:inherit;background:var(--sub-gold);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+}
+.subpage .sp-duo-dark p{position:relative;font-size:17px;line-height:1.7;color:rgba(246,242,234,.85)}
+
+/* ---------- Značka a telefón v texte ---------- */
+.subpage .sp-brand{margin-top:26px}
+.subpage .sp-brand img{display:block;width:170px;height:auto;border-radius:4px}
+.subpage .sp-tel{font-weight:600;color:var(--navy);white-space:nowrap;border-bottom:1px solid var(--sub-cta)}
+
+/* ---------- Tri piliere pod textom (Voda / Teplo / Vírivé systémy) ---------- */
+.subpage .sp-trio{list-style:none;margin:clamp(56px,6vw,88px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,48px)}
+.subpage .sp-trio li{padding:clamp(28px,2.6vw,40px);border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(243,239,231,.12)}
+.subpage .sp-trio h3{margin-top:18px;font-family:var(--heading);font-weight:400;font-size:26px;letter-spacing:-.01em;color:#f6f2ea}
+.subpage .sp-trio p{margin-top:12px;font-size:16px;line-height:1.65;color:rgba(246,242,234,.76)}
+
 /* ---------- Čísla hovoria za nás ---------- */
 .subpage .sp-stats{padding:clamp(80px,8vw,120px) var(--sub-gutter);text-align:center;color:var(--cream);background-color:var(--sub-deep);background-image:url("../../images/shared/wave-texture.svg");background-size:cover;background-position:center}
 .subpage .sp-stats h2{font-family:var(--heading);font-weight:400;font-size:clamp(34px,3vw,50px);line-height:1.1;letter-spacing:-.022em;color:#f6f2ea}
@@ -217,7 +244,10 @@
 /* ---------- Responzivita ---------- */
 @media(max-width:900px){
  .subpage{--sub-gutter:6%}
- .subpage .sp-split,.subpage .sp-team{grid-template-columns:1fr}
+ .subpage .sp-split,.subpage .sp-team,.subpage .sp-duo,.subpage .sp-trio{grid-template-columns:1fr}
+ .subpage .sp-duo-light{margin:0 0 24px;transform:none}
+ .subpage .sp-duo-dark{padding:36px 28px}
+ .subpage .sp-duo-frame{inset:0 0 14px -12px}
  .subpage .sp-team-photo{min-height:340px}
  .subpage .sp-team-side{padding:0 6% 48px}
  .subpage .sp-team-card{margin:-28px 0 0}
