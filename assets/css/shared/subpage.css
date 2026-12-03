@@ -205,6 +205,11 @@
 .subpage .sp-split-intro .sp-split-card p{font-size:17px;line-height:1.7}
 .subpage .sp-split-intro .sp-split-light{z-index:1;margin-right:0;padding:clamp(40px,3.6vw,56px) clamp(88px,7vw,120px) clamp(40px,3.6vw,56px) max(32px,calc((100vw - var(--sub-content))/2))}
 .subpage .sp-split-intro .sp-split-light>div{max-width:540px}
+.subpage .sp-split-intro .sp-split-light p+p{margin-top:14px}
+.subpage .sp-split-intro .sp-split-card p+p{margin-top:14px}
+.virivky-page .sp-hero-lead{max-width:620px;font-size:clamp(18px,1.4vw,21px);line-height:1.55}
+.virivky-page .sp-split-intro .sp-split-light,.wellness-page .sp-split-intro .sp-split-light{padding-top:clamp(56px,5vw,80px);padding-bottom:clamp(56px,5vw,80px)}
+.virivky-page .sp-split-intro .sp-split-card,.wellness-page .sp-split-intro .sp-split-card{padding-top:clamp(48px,4vw,64px);padding-bottom:clamp(48px,4vw,64px)}
 .subpage .sp-split-intro .sp-split-dark{z-index:3;margin-left:-64px}
 .subpage .sp-split-intro .sp-split-card{padding:clamp(34px,3vw,46px) max(32px,calc((100vw - var(--sub-content))/2)) clamp(34px,3vw,46px) clamp(72px,5.6vw,96px)}
 .subpage .sp-split-intro .sp-split-card p{max-width:540px}
@@ -224,6 +229,24 @@
 .subpage .sp-photo-band-inner p{margin-top:18px;max-width:440px;font-size:clamp(18px,1.4vw,22px);line-height:1.45;color:rgba(246,242,234,.9)}
 .subpage .sp-photo-band-inner .sp-button{margin-top:28px}
 @media(max-width:900px){.subpage .sp-photo-band-text:after{background:linear-gradient(180deg,rgba(2,14,28,.1) 20%,rgba(2,14,28,.75) 70%,rgba(2,14,28,.85) 100%)}.subpage .sp-photo-band-text{height:460px}.subpage .sp-photo-band-inner{padding:0 6% 48px}}
+
+/* ---------- Štyri karty s ikonami (Wellness) ---------- */
+.subpage .sp-features{list-style:none;margin:0 auto;padding:0;max-width:var(--sub-content);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
+.subpage .sp-features li{padding:clamp(28px,2.6vw,40px);background:#fff;border-radius:12px;box-shadow:0 2px 6px rgba(7,30,56,.06),0 18px 40px rgba(7,30,56,.1)}
+.subpage .sp-feature-icon{display:grid;place-items:center;width:60px;height:60px;border-radius:50%;color:var(--navy);border:1px solid rgba(212,175,98,.6);background:radial-gradient(circle at 50% 30%,rgba(212,175,98,.16),rgba(212,175,98,.03) 70%)}
+.subpage .sp-feature-icon svg{width:30px;height:30px;stroke-width:1.3}
+.subpage .sp-features h3{margin-top:20px;font-family:var(--heading);font-weight:400;font-size:26px;letter-spacing:-.01em;color:#0b2540}
+.subpage .sp-features p{margin-top:10px;font-size:16px;line-height:1.6;color:#3d5266}
+.subpage .sp-split+.sp-features-band{padding-top:calc(clamp(64px,6vw,96px) + 96px);padding-bottom:clamp(64px,6vw,96px)}
+
+/* ---------- Text pod nadpisom sekcie a mriežka vizualizácií ---------- */
+.subpage .sp-section-head-text p{max-width:760px;margin:22px auto 0;font-size:18px;line-height:1.65;color:#3d5266}
+.subpage .sp-viz{list-style:none;margin:0 auto;padding:0;max-width:var(--sub-content);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
+.subpage .sp-viz li{border-radius:12px;overflow:hidden;aspect-ratio:16/9;box-shadow:0 18px 40px rgba(7,30,56,.14)}
+.subpage .sp-viz img{display:block;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.65,.3,1)}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.subpage .sp-viz li:hover img{transform:scale(1.04)}}
+@media(max-width:1100px){.subpage .sp-features{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.subpage .sp-features,.subpage .sp-viz{grid-template-columns:1fr}}
 
 /* ---------- Zaboxovaný modro-biely úvod (podľa sekcie Skúsenosti na homepage) ---------- */
 .subpage .sp-duo-band{padding:clamp(72px,7vw,110px) var(--sub-gutter);background-color:var(--sub-deep);background-image:url("../../images/shared/wave-texture.svg");background-size:cover;background-position:center}
@@ -320,3 +343,74 @@
  .subpage .sp-stats-list li+li{border-left:0;border-top:1px solid rgba(243,239,231,.18);padding-top:28px}
  .subpage .sp-button{white-space:normal}
 }
+/* Wellness: jemnejšie tiene vrstveného úvodu */
+.wellness-page .sp-split-intro .sp-split-light,.virivky-page .sp-split-intro .sp-split-light{box-shadow:0 1px 3px rgba(0,8,20,.08),0 14px 32px -10px rgba(0,8,20,.18),0 30px 60px -20px rgba(0,8,20,.16)}
+.wellness-page .sp-split-intro .sp-split-card:before,.virivky-page .sp-split-intro .sp-split-card:before{box-shadow:-14px 10px 30px -14px rgba(0,8,20,.3),0 16px 30px -18px rgba(0,8,20,.26)}
+.ironpool-page .sp-copy>.sp-brand:first-child{margin:0 0 28px}
+.ironpool-page .sp-copy>.sp-brand:first-child img{width:180px;border-radius:0}
+.ironpool-page .ironpool-svah img{object-position:center 70%}
+@media(min-width:901px){.ironpool-page .ironpool-svah:after{background:linear-gradient(270deg,rgba(2,14,28,.88) 0%,rgba(2,14,28,.62) 28%,rgba(2,14,28,0) 52%),linear-gradient(180deg,transparent 55%,rgba(2,14,28,.35))}
+.ironpool-page .ironpool-svah .sp-photo-band-inner{align-items:flex-end;text-align:right}
+.ironpool-page .ironpool-svah .sp-photo-band-inner h2:after{margin-left:auto}}
+.virivky-page .sp-hero{min-height:max(560px,calc(100svh - 170px))}
+
+/* ---------- Kontakty ---------- */
+.kontakty-page .kontakt-konatel{margin-top:18px;color:#3d5266}
+.kontakty-page .kontakt-udaje{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:14px}
+.kontakty-page .kontakt-udaje li{display:flex;gap:14px;align-items:flex-start;font-size:17px;line-height:1.5;color:#0b2540}
+.kontakty-page .kontakt-udaje svg,.kontakty-page .tim-card a svg{flex:none;width:20px;height:20px;margin-top:2px;fill:none;stroke:var(--sub-cta);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.kontakty-page .kontakt-udaje a,.kontakty-page .tim-card a{color:inherit;text-decoration:none;transition:color .25s}
+.kontakty-page .kontakt-udaje a:hover,.kontakty-page .tim-card a:hover{color:var(--sub-cta)}
+.kontakty-page .sp-copy h3{margin-top:34px;font-family:var(--heading);font-weight:400;font-size:24px;color:#0b2540}
+.kontakty-page .kontakt-fakturacne{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;margin:14px 0 0;font-size:16px;line-height:1.5}
+.kontakty-page .kontakt-fakturacne dt{color:#6b7d8e}
+.kontakty-page .kontakt-fakturacne dd{margin:0;color:#0b2540}
+.kontakty-page .tim-grid{list-style:none;margin:0 auto;padding:0;max-width:var(--sub-content);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
+.kontakty-page .tim-card{display:flex;flex-direction:column;padding:28px 26px 26px;background:#fff;border-radius:12px;box-shadow:0 2px 6px rgba(7,30,56,.05),0 16px 34px rgba(7,30,56,.08)}
+.kontakty-page .tim-photo{width:88px;height:88px;border-radius:50%;overflow:hidden;border:1px solid rgba(212,175,98,.7);padding:3px;background:#fff}
+.kontakty-page .tim-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 22%;border-radius:50%}
+.kontakty-page .tim-initials{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:var(--sub-deep);color:#e9d7ae;font-family:var(--heading);font-size:28px;letter-spacing:.02em}
+.kontakty-page .tim-role{margin-top:20px;font-size:14px;line-height:1.4;color:#a77b3c}
+.kontakty-page .tim-card h3{margin:6px 0 14px;font-family:var(--heading);font-weight:400;font-size:23px;line-height:1.2;color:#0b2540}
+.kontakty-page .tim-card a{display:flex;gap:10px;align-items:center;margin-top:8px;font-size:15px;color:#3d5266;overflow-wrap:anywhere}
+.kontakty-page .tim-card a svg{width:17px;height:17px;margin:0}
+@media(max-width:1100px){.kontakty-page .tim-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.kontakty-page .tim-grid{grid-template-columns:1fr}}
+/* Kontakty: hero s mapkou Slovenska */
+.kontakty-page .kontakt-hero{background-color:var(--sub-deep);background-image:url("../../images/shared/wave-texture.svg");background-size:cover;background-position:center}
+.kontakty-page .kontakt-hero-grid{width:100%;max-width:var(--sub-content);margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 45%;align-items:center;gap:clamp(32px,4vw,72px)}
+.kontakty-page .kontakt-hero .sp-hero-lead{max-width:560px;font-size:clamp(18px,1.4vw,21px);line-height:1.55}
+.kontakty-page .kontakt-doprava{margin-top:22px;font-size:clamp(17px,1.25vw,19px);line-height:1.45;color:#e2bf85}
+.kontakty-page .kontakt-doprava strong{font-weight:600}
+.kontakty-page .kontakt-sk-map{position:relative;width:100%;aspect-ratio:1093/542}
+.kontakty-page .kontakt-sk-shape{position:absolute;inset:0;background:linear-gradient(135deg,rgba(233,215,174,.24),rgba(196,227,251,.12));-webkit-mask:url("../../images/kontakty/slovensko.png") center/contain no-repeat;mask:url("../../images/kontakty/slovensko.png") center/contain no-repeat}
+.kontakty-page .kontakt-sk-pin{position:absolute;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--sub-cta);box-shadow:0 0 0 4px rgba(218,159,85,.22)}
+.kontakty-page .kontakt-sk-pin:after{content:'';position:absolute;inset:-4px;border-radius:50%;border:1px solid var(--sub-cta);opacity:0}
+@media(prefers-reduced-motion:no-preference){.kontakty-page .kontakt-sk-pin:after{animation:sk-pulse 2.6s ease-out infinite}}
+@keyframes sk-pulse{0%{transform:scale(1);opacity:.8}100%{transform:scale(3.2);opacity:0}}
+@media(max-width:900px){.kontakty-page .kontakt-hero-grid{grid-template-columns:1fr;gap:36px}.kontakty-page .kontakt-sk-map{width:min(420px,100%)}}
+/* Kontakty: tím v tmavej sekcii so sklenenými kartami */
+.kontakty-page .tim-dark{background-color:var(--sub-deep);background-image:url("../../images/shared/wave-texture.svg");background-size:cover;background-position:center}
+.kontakty-page .tim-dark .sp-section-head h2{color:#f6f2ea}
+.kontakty-page .tim-dark .tim-card{align-items:center;text-align:center;padding:34px 22px 26px;background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.12);box-shadow:0 18px 40px rgba(0,8,20,.35);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:transform .45s cubic-bezier(.2,.7,.2,1),border-color .45s,box-shadow .45s}
+.kontakty-page .tim-dark .tim-photo{width:112px;height:112px;padding:4px;background:transparent;border:0;box-shadow:0 0 0 1.5px rgba(226,191,133,.75);transition:box-shadow .45s}
+.kontakty-page .tim-dark .tim-initials{background:rgba(255,255,255,.06);color:#e2bf85;font-size:34px}
+.kontakty-page .tim-dark .tim-role{margin-top:20px;font-size:13px;letter-spacing:.02em;color:#e2bf85}
+.kontakty-page .tim-dark .tim-card h3{margin:6px 0 18px;color:#f6f2ea}
+.kontakty-page .tim-contacts{margin-top:auto;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;width:100%}
+.kontakty-page .tim-dark .tim-card a.tim-pill{margin:0;display:inline-flex;gap:8px;align-items:center;max-width:100%;padding:7px 13px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);font-size:13.5px;line-height:1.3;color:rgba(246,242,234,.86);overflow-wrap:anywhere;transition:background .25s,border-color .25s,color .25s}
+.kontakty-page .tim-dark .tim-card a.tim-pill svg{width:15px;height:15px;stroke:#e2bf85;transition:stroke .25s}
+.kontakty-page .tim-dark .tim-card a.tim-pill:hover,.kontakty-page .tim-dark .tim-card a.tim-pill:focus-visible{background:var(--sub-cta);border-color:var(--sub-cta);color:#fff}
+.kontakty-page .tim-dark .tim-card a.tim-pill:hover svg,.kontakty-page .tim-dark .tim-card a.tim-pill:focus-visible svg{stroke:#fff}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .kontakty-page .tim-dark .tim-card:hover{transform:translateY(-6px);border-color:rgba(226,191,133,.4);box-shadow:0 26px 54px rgba(0,8,20,.45)}
+ .kontakty-page .tim-dark .tim-card:hover .tim-photo{box-shadow:0 0 0 1.5px #e2bf85,0 0 26px rgba(226,191,133,.45)}
+}
+/* Kontakty: mapa cez celú šírku medzi tímom a footerom */
+.kontakty-page .kontakt-mapa-band{position:relative;height:clamp(380px,34vw,480px);background:#e9ecef}
+.kontakty-page .kontakt-mapa-band iframe{display:block;width:100%;height:100%;border:0;filter:grayscale(1) contrast(1.05) brightness(1.02)}
+.kontakty-page .kontakt-mapa-card{position:absolute;left:max(var(--sub-gutter),calc((100vw - var(--sub-content))/2));top:50%;transform:translateY(-50%);max-width:360px;padding:30px 32px;border-radius:12px;background:rgba(2,14,28,.92);color:#f6f2ea;box-shadow:0 24px 50px rgba(0,8,20,.35)}
+.kontakty-page .kontakt-mapa-card h2{font-family:var(--heading);font-weight:400;font-size:28px;line-height:1.15;color:#f6f2ea}
+.kontakty-page .kontakt-mapa-card p{margin-top:12px;font-size:16px;line-height:1.55;color:rgba(246,242,234,.82)}
+.kontakty-page .kontakt-mapa-card .sp-button{margin-top:20px}
+@media(max-width:700px){.kontakty-page .kontakt-mapa-band{height:auto;display:flex;flex-direction:column}.kontakty-page .kontakt-mapa-band iframe{height:320px}.kontakty-page .kontakt-mapa-card{position:static;transform:none;max-width:none;border-radius:0;padding:28px 7%}}

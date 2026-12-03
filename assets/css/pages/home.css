@@ -445,3 +445,13 @@ body{background:#020e1c;background-image:none}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;scroll-behavior:auto!important}}
 /* Výraznejšie podfarbenie menu, najmä pod logom (čitateľnosť na svetlých fotkách). */
 .header:before{inset:0 0 -70px;background:radial-gradient(ellipse 340px 150px at 50% 30%,rgba(2,16,30,.62) 0%,rgba(2,16,30,.38) 45%,transparent 80%),linear-gradient(180deg,rgba(3,24,42,.78) 0%,rgba(3,24,42,.48) 45%,rgba(3,24,42,.14) 76%,transparent 100%)}
+
+/* Logá v dlaždiciach: biely vodoznak, farebné logo pri hoveri / otvorení */
+.tile-logo{display:grid;place-items:center}
+.tile-logo img{grid-area:1/1;display:block;height:20px;width:auto;max-width:92px;object-fit:contain;transition:opacity .35s}
+.tile-logo .logo-wm{opacity:.35}
+.choice[data-photo="ironpool"] .tile-logo .logo-wm{opacity:.5}
+.tile-logo .logo-color{opacity:0;filter:drop-shadow(0 2px 6px rgba(0,19,34,.5))}
+.choice:hover .tile-logo .logo-wm,.choice:focus-within .tile-logo .logo-wm,.choice.is-open .tile-logo .logo-wm{opacity:0}
+.choice:hover .tile-logo .logo-color,.choice:focus-within .tile-logo .logo-color,.choice.is-open .tile-logo .logo-color{opacity:1}
+@media(max-width:760px){.tile-logo img{height:16px;max-width:74px}}
