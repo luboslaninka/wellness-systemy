@@ -1,2 +1,10 @@
 /* Styles specific to the home experience section.
    Keep existing approved rules in pages/home.css; add scoped changes here. */
+
+/* Odznak 26 rokov: jedna plynulá veľkosť a obsah škálovaný spolu s kruhom (nahrádza skokové veľkosti z home.css). */
+.home-page .experience-card{--badge:clamp(120px,11vw,160px);grid-template-columns:var(--badge) minmax(0,1fr)}
+.home-page .experience-card .anniversary-badge{width:var(--badge);height:var(--badge)}
+.home-page .experience-card .anniversary-badge .sp-badge strong{font-size:calc(var(--badge) * .4)}
+.home-page .experience-card .anniversary-badge .sp-badge span{margin-top:calc(var(--badge) * .03);font-size:calc(var(--badge) * .1);line-height:1.25}
+/* Text vedľa odznaku nesmie zachádzať pod tmavú kartu s vyjadrením konateľa. */
+@media(min-width:901px){.home-page .experience-card{padding-right:104px}}
