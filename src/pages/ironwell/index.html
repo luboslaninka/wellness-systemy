@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IronWell — WELLNESS SYSTEMY</title>
+<meta name="description" content="IronWell – modulárne wellness z lodného kontajnera od WELLNESS SYSTEMY. Sauny, SPA moduly aj bazény dovezieme hotové.">
+<meta name="theme-color" content="#07315b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ base }}assets/css/shared/base.css">
+<link rel="stylesheet" href="{{ base }}assets/css/pages/home.css">
+<link rel="stylesheet" href="{{ base }}assets/css/shared/subpage.css">
+<link rel="stylesheet" href="{{ base }}assets/css/shared/footer.css">
+<link rel="stylesheet" href="{{ base }}assets/css/pages/ironwell.css">
+</head>
+<body class="subpage ironwell-page">
+<a class="skip" href="#hlavny-obsah">Preskočiť na obsah</a>
+{{ include: shared/header.html }}
+<main id="hlavny-obsah">
+{{ include: ironwell/hero.html }}
+{{ include: ironwell/uvod.html }}
+{{ include: ironwell/pre-koho.html }}
+{{ include: ironwell/tim.html }}
+</main>
+{{ include: shared/footer.html }}
+<script src="{{ base }}assets/js/shared/navigation.js" defer></script>
+<script src="{{ base }}assets/js/shared/counters.js" defer></script>
+<script src="{{ base }}assets/js/shared/footer-form.js" defer></script>
+</body>
+</html>
