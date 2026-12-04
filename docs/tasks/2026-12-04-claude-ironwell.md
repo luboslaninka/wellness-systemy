@@ -16,3 +16,5 @@ hero s fotkou kontajnerovej sauny so SPA terasou, úvod s logom a preklikom na i
 - `assets/css/pages/ironwell.css`
 - `assets/images/ironwell/hero.jpg`, `privatne.jpg`, `wellness.jpg`
 - `src/partials/home/hero/produkty.html`: dlaždica IronWell vedie na podstránku, fotka dlaždice = hero podstránky.
+
+- Blok „Zvonku oceľ, zvnútra wellness“ (`ocel.html`) pod úvodom: text a 4 fotky v kartách `sp-features` (sivý pás), sekcia Pre koho prepnutá na svetlý pás kvôli rytmu (fotky dodal Ľubo, `interier/vyhlad/ram/dodanie.jpg`).
