@@ -1,15 +1,8 @@
-// Realizácie: rozbalenie galérií a prehliadač fotiek cez celú obrazovku.
+// Realizácie: galérie a prehliadač fotiek cez celú obrazovku.
 (function () {
-  document.querySelectorAll('.rz-toggle').forEach(function (btn) {
-    var list = btn.closest('section').querySelector('.rz-grid');
-    var extra = Array.prototype.slice.call(list.querySelectorAll('li')).slice(4);
-    btn.addEventListener('click', function () {
-      var open = btn.getAttribute('aria-expanded') === 'true';
-      extra.forEach(function (li) { li.hidden = open; });
-      btn.setAttribute('aria-expanded', String(!open));
-      btn.textContent = open ? btn.dataset.more : btn.dataset.less;
-      if (open) list.closest('section').scrollIntoView({ behavior: 'smooth', block: 'start' });
-    });
+  // „Zobraziť všetky“ otvorí prehliadač na prvej fotke galérie.
+  document.querySelectorAll('.rz-all').forEach(function (btn) {
+    btn.addEventListener('click', function () { btn.closest('.rz-panel').querySelector('.rz-grid a').click(); });
   });
 
   var icon = function (d) { return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + d + '"/></svg>'; };
