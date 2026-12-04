@@ -1,0 +1,43 @@
+/* Rozbaľovacie podmenu v hlavnej navigácii (Riešenia na mieru, Produkty) */
+.nav-item{position:relative;display:flex;align-items:center;gap:4px}
+.sub-toggle{display:grid;place-items:center;width:22px;height:22px;padding:0;border:0;background:none;color:inherit;cursor:pointer;opacity:.8;transition:transform .3s,opacity .2s}
+.sub-toggle svg{width:14px;height:14px;stroke-width:1.8}
+.nav-item:hover .sub-toggle,.nav-item.is-sub-open .sub-toggle{opacity:1}
+.nav-sub{position:absolute;z-index:20;top:100%;left:-24px;padding-top:18px;visibility:hidden;transition:visibility 0s linear .32s;pointer-events:none}
+.nav-sub-panel{opacity:0;transform:translateY(-8px);transition:opacity .28s ease,transform .32s cubic-bezier(.2,.65,.3,1)}
+.nav-sub-panel{position:relative;isolation:isolate;width:340px;padding:10px;background:linear-gradient(160deg,rgba(255,255,255,.2) 0%,rgba(255,255,255,.08) 100%),rgba(6,24,44,.28);-webkit-backdrop-filter:blur(22px) saturate(150%);backdrop-filter:blur(22px) saturate(150%);border:1px solid rgba(255,255,255,.28);border-radius:16px;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 24px 48px -16px rgba(0,8,20,.45)}
+.nav-sub-panel:before{display:none}
+.nav-sub-frame{display:none}
+
+.nav-sub ul{position:relative;list-style:none;margin:0;padding:6px;display:grid;gap:2px}
+.navigation .nav-sub a{display:flex;align-items:center;gap:14px;padding:10px 12px;border-radius:10px;color:#f6f2ea;transition:background .2s}
+.navigation .nav-sub a:after{display:none}
+.nav-sub img{flex:none;width:48px;height:48px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px rgba(255,255,255,.5)}
+.nav-sub a span{display:grid;gap:2px;min-width:0}
+.nav-sub strong{font-family:var(--heading);font-weight:400;font-size:18px;line-height:1.15;color:#fff;text-shadow:0 1px 8px rgba(0,10,24,.35);transition:color .2s}
+.nav-sub small{font-size:13px;line-height:1.35;color:rgba(255,255,255,.82);text-shadow:0 1px 6px rgba(0,10,24,.35)}
+.navigation .nav-sub a:hover,.navigation .nav-sub a:focus-visible{background:rgba(255,255,255,.14)}
+.navigation .nav-sub a:hover strong,.navigation .nav-sub a:focus-visible strong{color:#e3c27a}
+.navigation .nav-sub a:focus-visible{outline:2px solid #e3c27a;outline-offset:-2px}
+@media(min-width:761px){
+ .nav-item:hover .nav-sub,.nav-item.is-sub-open .nav-sub,.nav-item:focus-within .nav-sub{visibility:visible;pointer-events:auto;transition-delay:0s}
+ .nav-item:hover .nav-sub-panel,.nav-item.is-sub-open .nav-sub-panel,.nav-item:focus-within .nav-sub-panel{opacity:1;transform:none}
+ .nav-item:hover .sub-toggle,.nav-item.is-sub-open .sub-toggle{transform:rotate(180deg)}
+}
+@media(min-width:761px){.nav-item.is-dismissed .nav-sub{visibility:hidden;pointer-events:none}.nav-item.is-dismissed .nav-sub-panel{opacity:0;transform:translateY(-8px)}.nav-item.is-dismissed .sub-toggle{transform:none}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.nav-sub-panel{background:rgba(8,35,61,.88)}}
+@media(prefers-reduced-motion:reduce){.nav-sub,.nav-sub-panel{transition:none}}
+@media(max-width:760px){
+ .nav-item{flex-wrap:wrap;width:100%;gap:0}
+ .nav-item .nav-parent{flex:1}
+ .sub-toggle{width:40px;height:32px}
+ .nav-item.is-sub-open .sub-toggle{transform:rotate(180deg)}
+ .nav-sub{position:static;display:none;width:100%;padding:12px 0 0;visibility:visible;pointer-events:auto;transition:none}
+ .nav-sub-panel{opacity:1;transform:none;transition:none}
+ .nav-item.is-sub-open .nav-sub{display:block}
+ .nav-sub-panel{width:auto;padding:4px 0 4px 14px;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none;border:0;border-left:1px solid rgba(227,194,122,.5);border-radius:0}
+ .nav-sub-panel:before,.nav-sub-frame,.nav-sub img,.nav-sub small{display:none}
+ .nav-sub ul{padding:0;gap:14px}
+ .navigation .nav-sub a{padding:0;border-radius:0}
+ .nav-sub strong{font-family:inherit;font-size:16px}
+}

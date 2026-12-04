@@ -1,0 +1,1541 @@
+{
+"assets/images/bazeny/foliove.jpg": {
+"h": 1050,
+"m": 800,
+"w": 1400
+},
+"assets/images/bazeny/hero.jpg": {
+"h": 1100,
+"m": 800,
+"w": 2400
+},
+"assets/images/bazeny/ironpool.jpg": {
+"h": 787,
+"m": 800,
+"w": 1400
+},
+"assets/images/bazeny/keramicke.jpg": {
+"h": 934,
+"m": 800,
+"w": 1400
+},
+"assets/images/bazeny/nerezove.jpg": {
+"h": 1050,
+"m": 800,
+"w": 1400
+},
+"assets/images/bazeny/prefabrikovane.jpg": {
+"h": 933,
+"m": 800,
+"w": 1400
+},
+"assets/images/bazeny/prekrytia.jpg": {
+"h": 674,
+"m": 800,
+"w": 1200
+},
+"assets/images/bazeny/realizacie.jpg": {
+"h": 1000,
+"m": 800,
+"w": 2400
+},
+"assets/images/bazeny/zlaby.jpg": {
+"h": 737,
+"m": 800,
+"w": 1400
+},
+"assets/images/home/bazeny.jpg": {
+"h": 1400,
+"m": 800,
+"w": 1200
+},
+"assets/images/home/hero-komplexne.jpg": {
+"h": 1024,
+"m": 800,
+"w": 1536
+},
+"assets/images/home/ironpool.jpg": {
+"h": 678,
+"m": 800,
+"w": 1024
+},
+"assets/images/home/ironwell.jpg": {
+"h": 358,
+"w": 358
+},
+"assets/images/home/komplexne-riesenia.jpg": {
+"h": 900,
+"m": 800,
+"w": 1600
+},
+"assets/images/home/nas-tim.jpg": {
+"h": 793,
+"m": 800,
+"w": 1200
+},
+"assets/images/home/ponuka-sauny.jpg": {
+"h": 1100,
+"m": 800,
+"w": 2400
+},
+"assets/images/home/realizacie/realizacia-1.jpg": {
+"h": 665,
+"w": 1000
+},
+"assets/images/home/realizacie/realizacia-2.jpg": {
+"h": 665,
+"w": 1000
+},
+"assets/images/home/realizacie/realizacia-3.jpg": {
+"h": 665,
+"w": 1000
+},
+"assets/images/home/realizacie/realizacia-4.jpg": {
+"h": 662,
+"w": 1000
+},
+"assets/images/home/realizacie/realizacia-5.jpg": {
+"h": 662,
+"w": 1000
+},
+"assets/images/home/realizacie/realizacia-6.jpg": {
+"h": 604,
+"w": 1000
+},
+"assets/images/home/sauna.jpg": {
+"h": 681,
+"m": 800,
+"w": 1024
+},
+"assets/images/home/virivka.jpg": {
+"h": 358,
+"w": 358
+},
+"assets/images/home/wellness.jpg": {
+"h": 681,
+"m": 800,
+"w": 1024
+},
+"assets/images/ironpool/hero.jpg": {
+"h": 1200,
+"m": 800,
+"w": 1800
+},
+"assets/images/ironpool/logo-mark.png": {
+"h": 121,
+"w": 492
+},
+"assets/images/ironpool/logo.png": {
+"h": 168,
+"w": 500
+},
+"assets/images/ironpool/svah.jpg": {
+"h": 1013,
+"m": 800,
+"w": 1800
+},
+"assets/images/ironpool/terasa.jpg": {
+"h": 785,
+"m": 800,
+"w": 1400
+},
+"assets/images/ironwell/dodanie.jpg": {
+"h": 323,
+"w": 287
+},
+"assets/images/ironwell/hero.jpg": {
+"h": 1024,
+"m": 800,
+"w": 1536
+},
+"assets/images/ironwell/interier.jpg": {
+"h": 323,
+"w": 287
+},
+"assets/images/ironwell/privatne.jpg": {
+"h": 549,
+"w": 583
+},
+"assets/images/ironwell/ram.jpg": {
+"h": 323,
+"w": 287
+},
+"assets/images/ironwell/vyhlad.jpg": {
+"h": 323,
+"w": 287
+},
+"assets/images/ironwell/wellness.jpg": {
+"h": 658,
+"w": 874
+},
+"assets/images/kariera/graf.png": {
+"h": 686,
+"m": 800,
+"w": 1600
+},
+"assets/images/kariera/hero.jpg": {
+"h": 1013,
+"m": 800,
+"w": 1800
+},
+"assets/images/kariera/majster-vyroby.jpg": {
+"h": 1013,
+"m": 800,
+"w": 1800
+},
+"assets/images/kariera/montaz-saun.jpg": {
+"h": 998,
+"w": 721
+},
+"assets/images/kariera/montazny-technik-zamocnik.jpg": {
+"h": 1013,
+"m": 800,
+"w": 1800
+},
+"assets/images/kariera/obchodny-manager.jpg": {
+"h": 787,
+"m": 800,
+"w": 1400
+},
+"assets/images/kariera/projektovy-majster.jpg": {
+"h": 618,
+"m": 800,
+"w": 1144
+},
+"assets/images/kariera/servisny-technik.jpg": {
+"h": 1013,
+"m": 800,
+"w": 1800
+},
+"assets/images/radime-vam/8-faz.jpg": {
+"h": 1197,
+"m": 800,
+"w": 1800
+},
+"assets/images/radime-vam/ako-si-vyberat.jpg": {
+"h": 604,
+"w": 900
+},
+"assets/images/radime-vam/faza-1.jpg": {
+"h": 395,
+"w": 594
+},
+"assets/images/radime-vam/faza-2.jpg": {
+"h": 395,
+"w": 594
+},
+"assets/images/radime-vam/faza-3.jpg": {
+"h": 395,
+"w": 594
+},
+"assets/images/radime-vam/faza-4.jpg": {
+"h": 395,
+"w": 594
+},
+"assets/images/radime-vam/faza-5.jpg": {
+"h": 395,
+"w": 594
+},
+"assets/images/radime-vam/faza-6.jpg": {
+"h": 395,
+"w": 594
+},
+"assets/images/radime-vam/faza-7.jpg": {
+"h": 395,
+"w": 594
+},
+"assets/images/radime-vam/hero.jpg": {
+"h": 606,
+"m": 800,
+"w": 1800
+},
+"assets/images/radime-vam/intouch.png": {
+"h": 200,
+"w": 280
+},
+"assets/images/radime-vam/kingspas.jpg": {
+"h": 556,
+"m": 800,
+"w": 1800
+},
+"assets/images/radime-vam/opytali.jpg": {
+"h": 1367,
+"m": 800,
+"w": 1800
+},
+"assets/images/realizacie/bazeny/01-t.jpg": {
+"h": 405,
+"w": 720
+},
+"assets/images/realizacie/bazeny/01.jpg": {
+"h": 675,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/bazeny/02-t.jpg": {
+"h": 413,
+"w": 720
+},
+"assets/images/realizacie/bazeny/02.jpg": {
+"h": 688,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/bazeny/03-t.jpg": {
+"h": 720,
+"w": 482
+},
+"assets/images/realizacie/bazeny/03.jpg": {
+"h": 1200,
+"w": 804
+},
+"assets/images/realizacie/bazeny/04-t.jpg": {
+"h": 431,
+"w": 720
+},
+"assets/images/realizacie/bazeny/04.jpg": {
+"h": 719,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/bazeny/05-t.jpg": {
+"h": 457,
+"w": 720
+},
+"assets/images/realizacie/bazeny/05.jpg": {
+"h": 761,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/bazeny/06-t.jpg": {
+"h": 434,
+"w": 720
+},
+"assets/images/realizacie/bazeny/06.jpg": {
+"h": 724,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/bazeny/07-t.jpg": {
+"h": 460,
+"w": 720
+},
+"assets/images/realizacie/bazeny/07.jpg": {
+"h": 767,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/bazeny/08-t.jpg": {
+"h": 468,
+"w": 720
+},
+"assets/images/realizacie/bazeny/08.jpg": {
+"h": 650,
+"w": 1000
+},
+"assets/images/realizacie/bazeny/09-t.jpg": {
+"h": 468,
+"w": 720
+},
+"assets/images/realizacie/bazeny/09.jpg": {
+"h": 650,
+"w": 1000
+},
+"assets/images/realizacie/bazeny/10-t.jpg": {
+"h": 550,
+"w": 720
+},
+"assets/images/realizacie/bazeny/10.jpg": {
+"h": 935,
+"m": 800,
+"w": 1225
+},
+"assets/images/realizacie/bazeny/11-t.jpg": {
+"h": 656,
+"w": 720
+},
+"assets/images/realizacie/bazeny/11.jpg": {
+"h": 1200,
+"m": 800,
+"w": 1317
+},
+"assets/images/realizacie/bazeny/12-t.jpg": {
+"h": 720,
+"w": 609
+},
+"assets/images/realizacie/bazeny/12.jpg": {
+"h": 1200,
+"m": 800,
+"w": 1015
+},
+"assets/images/realizacie/bazeny/13-t.jpg": {
+"h": 240,
+"w": 720
+},
+"assets/images/realizacie/bazeny/13.jpg": {
+"h": 534,
+"m": 800,
+"w": 1600
+},
+"assets/images/realizacie/bazeny/14-t.jpg": {
+"h": 468,
+"w": 720
+},
+"assets/images/realizacie/bazeny/14.jpg": {
+"h": 650,
+"w": 1000
+},
+"assets/images/realizacie/bazeny/15-t.jpg": {
+"h": 298,
+"w": 720
+},
+"assets/images/realizacie/bazeny/15.jpg": {
+"h": 662,
+"m": 800,
+"w": 1600
+},
+"assets/images/realizacie/bazeny/16-t.jpg": {
+"h": 720,
+"w": 477
+},
+"assets/images/realizacie/bazeny/16.jpg": {
+"h": 1600,
+"m": 800,
+"w": 1060
+},
+"assets/images/realizacie/bazeny/17-t.jpg": {
+"h": 468,
+"w": 720
+},
+"assets/images/realizacie/bazeny/17.jpg": {
+"h": 650,
+"w": 1000
+},
+"assets/images/realizacie/bazeny/18-t.jpg": {
+"h": 271,
+"w": 720
+},
+"assets/images/realizacie/bazeny/18.jpg": {
+"h": 603,
+"m": 800,
+"w": 1600
+},
+"assets/images/realizacie/bazeny/19-t.jpg": {
+"h": 276,
+"w": 720
+},
+"assets/images/realizacie/bazeny/19.jpg": {
+"h": 613,
+"m": 800,
+"w": 1600
+},
+"assets/images/realizacie/bazeny/20-t.jpg": {
+"h": 252,
+"w": 720
+},
+"assets/images/realizacie/bazeny/20.jpg": {
+"h": 561,
+"m": 800,
+"w": 1600
+},
+"assets/images/realizacie/bazeny/21-t.jpg": {
+"h": 454,
+"w": 720
+},
+"assets/images/realizacie/bazeny/21.jpg": {
+"h": 630,
+"w": 1000
+},
+"assets/images/realizacie/bazeny/22-t.jpg": {
+"h": 404,
+"w": 720
+},
+"assets/images/realizacie/bazeny/22.jpg": {
+"h": 674,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/bazeny/23-t.jpg": {
+"h": 404,
+"w": 720
+},
+"assets/images/realizacie/bazeny/23.jpg": {
+"h": 674,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/bazeny/24-t.jpg": {
+"h": 446,
+"w": 720
+},
+"assets/images/realizacie/bazeny/24.jpg": {
+"h": 991,
+"m": 800,
+"w": 1600
+},
+"assets/images/realizacie/bazeny/25-t.jpg": {
+"h": 540,
+"w": 720
+},
+"assets/images/realizacie/bazeny/25.jpg": {
+"h": 900,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/bazeny/26-t.jpg": {
+"h": 540,
+"w": 720
+},
+"assets/images/realizacie/bazeny/26.jpg": {
+"h": 1200,
+"m": 800,
+"w": 1600
+},
+"assets/images/realizacie/bazeny/27-t.jpg": {
+"h": 720,
+"w": 540
+},
+"assets/images/realizacie/bazeny/27.jpg": {
+"h": 1200,
+"w": 900
+},
+"assets/images/realizacie/bazeny/28-t.jpg": {
+"h": 505,
+"w": 720
+},
+"assets/images/realizacie/bazeny/28.jpg": {
+"h": 841,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/bazeny/29-t.jpg": {
+"h": 489,
+"w": 720
+},
+"assets/images/realizacie/bazeny/29.jpg": {
+"h": 815,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/bazeny/30-t.jpg": {
+"h": 540,
+"w": 720
+},
+"assets/images/realizacie/bazeny/30.jpg": {
+"h": 900,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/bazeny/31-t.jpg": {
+"h": 407,
+"w": 720
+},
+"assets/images/realizacie/bazeny/31.jpg": {
+"h": 679,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/bazeny/32-t.jpg": {
+"h": 407,
+"w": 720
+},
+"assets/images/realizacie/bazeny/32.jpg": {
+"h": 679,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/bazeny/33-t.jpg": {
+"h": 407,
+"w": 720
+},
+"assets/images/realizacie/bazeny/33.jpg": {
+"h": 679,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/bazeny/34-t.jpg": {
+"h": 407,
+"w": 720
+},
+"assets/images/realizacie/bazeny/34.jpg": {
+"h": 905,
+"m": 800,
+"w": 1600
+},
+"assets/images/realizacie/bazeny/35-t.jpg": {
+"h": 405,
+"w": 720
+},
+"assets/images/realizacie/bazeny/35.jpg": {
+"h": 675,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/bazeny/36-t.jpg": {
+"h": 405,
+"w": 720
+},
+"assets/images/realizacie/bazeny/36.jpg": {
+"h": 675,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/bazeny/37-t.jpg": {
+"h": 405,
+"w": 720
+},
+"assets/images/realizacie/bazeny/37.jpg": {
+"h": 675,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/sauny/01-t.jpg": {
+"h": 479,
+"w": 720
+},
+"assets/images/realizacie/sauny/01.jpg": {
+"h": 798,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/sauny/02-t.jpg": {
+"h": 481,
+"w": 720
+},
+"assets/images/realizacie/sauny/02.jpg": {
+"h": 1068,
+"m": 800,
+"w": 1600
+},
+"assets/images/realizacie/sauny/03-t.jpg": {
+"h": 577,
+"w": 720
+},
+"assets/images/realizacie/sauny/03.jpg": {
+"h": 1283,
+"m": 800,
+"w": 1600
+},
+"assets/images/realizacie/sauny/04-t.jpg": {
+"h": 457,
+"w": 720
+},
+"assets/images/realizacie/sauny/04.jpg": {
+"h": 1015,
+"m": 800,
+"w": 1600
+},
+"assets/images/realizacie/sauny/05-t.jpg": {
+"h": 396,
+"w": 720
+},
+"assets/images/realizacie/sauny/05.jpg": {
+"h": 879,
+"m": 800,
+"w": 1600
+},
+"assets/images/realizacie/sauny/06-t.jpg": {
+"h": 477,
+"w": 720
+},
+"assets/images/realizacie/sauny/06.jpg": {
+"h": 663,
+"w": 1000
+},
+"assets/images/realizacie/sauny/07-t.jpg": {
+"h": 414,
+"w": 720
+},
+"assets/images/realizacie/sauny/07.jpg": {
+"h": 920,
+"m": 800,
+"w": 1600
+},
+"assets/images/realizacie/sauny/08-t.jpg": {
+"h": 470,
+"w": 720
+},
+"assets/images/realizacie/sauny/08.jpg": {
+"h": 1044,
+"m": 800,
+"w": 1600
+},
+"assets/images/realizacie/sauny/09-t.jpg": {
+"h": 477,
+"w": 720
+},
+"assets/images/realizacie/sauny/09.jpg": {
+"h": 795,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/sauny/10-t.jpg": {
+"h": 720,
+"w": 502
+},
+"assets/images/realizacie/sauny/10.jpg": {
+"h": 1200,
+"w": 836
+},
+"assets/images/realizacie/sauny/11-t.jpg": {
+"h": 515,
+"w": 720
+},
+"assets/images/realizacie/sauny/11.jpg": {
+"h": 859,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/sauny/12-t.jpg": {
+"h": 720,
+"w": 520
+},
+"assets/images/realizacie/sauny/12.jpg": {
+"h": 998,
+"w": 721
+},
+"assets/images/realizacie/sauny/13-t.jpg": {
+"h": 451,
+"w": 720
+},
+"assets/images/realizacie/sauny/13.jpg": {
+"h": 721,
+"m": 800,
+"w": 1151
+},
+"assets/images/realizacie/sauny/14-t.jpg": {
+"h": 474,
+"w": 720
+},
+"assets/images/realizacie/sauny/14.jpg": {
+"h": 790,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/sauny/15-t.jpg": {
+"h": 720,
+"w": 481
+},
+"assets/images/realizacie/sauny/15.jpg": {
+"h": 1200,
+"w": 802
+},
+"assets/images/realizacie/sauny/16-t.jpg": {
+"h": 407,
+"w": 720
+},
+"assets/images/realizacie/sauny/16.jpg": {
+"h": 679,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/sauny/17-t.jpg": {
+"h": 458,
+"w": 720
+},
+"assets/images/realizacie/sauny/17.jpg": {
+"h": 764,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/sauny/18-t.jpg": {
+"h": 437,
+"w": 720
+},
+"assets/images/realizacie/sauny/18.jpg": {
+"h": 679,
+"m": 800,
+"w": 1120
+},
+"assets/images/realizacie/sauny/19-t.jpg": {
+"h": 720,
+"w": 466
+},
+"assets/images/realizacie/sauny/19.jpg": {
+"h": 1200,
+"w": 777
+},
+"assets/images/realizacie/sauny/20-t.jpg": {
+"h": 405,
+"w": 720
+},
+"assets/images/realizacie/sauny/20.jpg": {
+"h": 675,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/sauny/21-t.jpg": {
+"h": 720,
+"w": 577
+},
+"assets/images/realizacie/sauny/21.jpg": {
+"h": 1200,
+"w": 961
+},
+"assets/images/realizacie/sauny/22-t.jpg": {
+"h": 407,
+"w": 720
+},
+"assets/images/realizacie/sauny/22.jpg": {
+"h": 679,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/sauny/23-t.jpg": {
+"h": 720,
+"w": 438
+},
+"assets/images/realizacie/sauny/23.jpg": {
+"h": 1200,
+"w": 730
+},
+"assets/images/realizacie/sauny/24-t.jpg": {
+"h": 532,
+"w": 720
+},
+"assets/images/realizacie/sauny/24.jpg": {
+"h": 886,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/sauny/25-t.jpg": {
+"h": 655,
+"w": 720
+},
+"assets/images/realizacie/sauny/25.jpg": {
+"h": 1091,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/sauny/26-t.jpg": {
+"h": 655,
+"w": 720
+},
+"assets/images/realizacie/sauny/26.jpg": {
+"h": 1091,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/sauny/27-t.jpg": {
+"h": 655,
+"w": 720
+},
+"assets/images/realizacie/sauny/27.jpg": {
+"h": 1091,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/sauny/28-t.jpg": {
+"h": 477,
+"w": 720
+},
+"assets/images/realizacie/sauny/28.jpg": {
+"h": 1061,
+"m": 800,
+"w": 1600
+},
+"assets/images/realizacie/sauny/29-t.jpg": {
+"h": 655,
+"w": 720
+},
+"assets/images/realizacie/sauny/29.jpg": {
+"h": 1091,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/sauny/30-t.jpg": {
+"h": 468,
+"w": 720
+},
+"assets/images/realizacie/sauny/30.jpg": {
+"h": 650,
+"w": 1000
+},
+"assets/images/realizacie/sauny/31-t.jpg": {
+"h": 235,
+"w": 720
+},
+"assets/images/realizacie/sauny/31.jpg": {
+"h": 523,
+"m": 800,
+"w": 1600
+},
+"assets/images/realizacie/sauny/32-t.jpg": {
+"h": 468,
+"w": 720
+},
+"assets/images/realizacie/sauny/32.jpg": {
+"h": 650,
+"w": 1000
+},
+"assets/images/realizacie/wellness/01-t.jpg": {
+"h": 479,
+"w": 720
+},
+"assets/images/realizacie/wellness/01.jpg": {
+"h": 798,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/02-t.jpg": {
+"h": 479,
+"w": 720
+},
+"assets/images/realizacie/wellness/02.jpg": {
+"h": 798,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/03-t.jpg": {
+"h": 479,
+"w": 720
+},
+"assets/images/realizacie/wellness/03.jpg": {
+"h": 798,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/04-t.jpg": {
+"h": 479,
+"w": 720
+},
+"assets/images/realizacie/wellness/04.jpg": {
+"h": 798,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/05-t.jpg": {
+"h": 479,
+"w": 720
+},
+"assets/images/realizacie/wellness/05.jpg": {
+"h": 798,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/06-t.jpg": {
+"h": 479,
+"w": 720
+},
+"assets/images/realizacie/wellness/06.jpg": {
+"h": 798,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/07-t.jpg": {
+"h": 479,
+"w": 720
+},
+"assets/images/realizacie/wellness/07.jpg": {
+"h": 798,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/08-t.jpg": {
+"h": 479,
+"w": 720
+},
+"assets/images/realizacie/wellness/08.jpg": {
+"h": 798,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/09-t.jpg": {
+"h": 479,
+"w": 720
+},
+"assets/images/realizacie/wellness/09.jpg": {
+"h": 798,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/10-t.jpg": {
+"h": 479,
+"w": 720
+},
+"assets/images/realizacie/wellness/10.jpg": {
+"h": 798,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/11-t.jpg": {
+"h": 479,
+"w": 720
+},
+"assets/images/realizacie/wellness/11.jpg": {
+"h": 798,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/12-t.jpg": {
+"h": 479,
+"w": 720
+},
+"assets/images/realizacie/wellness/12.jpg": {
+"h": 798,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/13-t.jpg": {
+"h": 479,
+"w": 720
+},
+"assets/images/realizacie/wellness/13.jpg": {
+"h": 798,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/14-t.jpg": {
+"h": 479,
+"w": 720
+},
+"assets/images/realizacie/wellness/14.jpg": {
+"h": 798,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/15-t.jpg": {
+"h": 479,
+"w": 720
+},
+"assets/images/realizacie/wellness/15.jpg": {
+"h": 798,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/16-t.jpg": {
+"h": 479,
+"w": 720
+},
+"assets/images/realizacie/wellness/16.jpg": {
+"h": 798,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/17-t.jpg": {
+"h": 479,
+"w": 720
+},
+"assets/images/realizacie/wellness/17.jpg": {
+"h": 798,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/18-t.jpg": {
+"h": 479,
+"w": 720
+},
+"assets/images/realizacie/wellness/18.jpg": {
+"h": 798,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/19-t.jpg": {
+"h": 479,
+"w": 720
+},
+"assets/images/realizacie/wellness/19.jpg": {
+"h": 798,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/20-t.jpg": {
+"h": 479,
+"w": 720
+},
+"assets/images/realizacie/wellness/20.jpg": {
+"h": 798,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/21-t.jpg": {
+"h": 468,
+"w": 720
+},
+"assets/images/realizacie/wellness/21.jpg": {
+"h": 650,
+"w": 1000
+},
+"assets/images/realizacie/wellness/22-t.jpg": {
+"h": 468,
+"w": 720
+},
+"assets/images/realizacie/wellness/22.jpg": {
+"h": 650,
+"w": 1000
+},
+"assets/images/realizacie/wellness/23-t.jpg": {
+"h": 326,
+"w": 720
+},
+"assets/images/realizacie/wellness/23.jpg": {
+"h": 725,
+"m": 800,
+"w": 1600
+},
+"assets/images/realizacie/wellness/24-t.jpg": {
+"h": 477,
+"w": 720
+},
+"assets/images/realizacie/wellness/24.jpg": {
+"h": 795,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/25-t.jpg": {
+"h": 477,
+"w": 720
+},
+"assets/images/realizacie/wellness/25.jpg": {
+"h": 795,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/26-t.jpg": {
+"h": 477,
+"w": 720
+},
+"assets/images/realizacie/wellness/26.jpg": {
+"h": 795,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/27-t.jpg": {
+"h": 477,
+"w": 720
+},
+"assets/images/realizacie/wellness/27.jpg": {
+"h": 795,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/28-t.jpg": {
+"h": 477,
+"w": 720
+},
+"assets/images/realizacie/wellness/28.jpg": {
+"h": 795,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/29-t.jpg": {
+"h": 477,
+"w": 720
+},
+"assets/images/realizacie/wellness/29.jpg": {
+"h": 795,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/30-t.jpg": {
+"h": 720,
+"w": 540
+},
+"assets/images/realizacie/wellness/30.jpg": {
+"h": 1200,
+"w": 900
+},
+"assets/images/realizacie/wellness/31-t.jpg": {
+"h": 482,
+"w": 720
+},
+"assets/images/realizacie/wellness/31.jpg": {
+"h": 804,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/32-t.jpg": {
+"h": 428,
+"w": 720
+},
+"assets/images/realizacie/wellness/32.jpg": {
+"h": 713,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/33-t.jpg": {
+"h": 406,
+"w": 720
+},
+"assets/images/realizacie/wellness/33.jpg": {
+"h": 721,
+"m": 800,
+"w": 1280
+},
+"assets/images/realizacie/wellness/34-t.jpg": {
+"h": 407,
+"w": 720
+},
+"assets/images/realizacie/wellness/34.jpg": {
+"h": 679,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/35-t.jpg": {
+"h": 407,
+"w": 720
+},
+"assets/images/realizacie/wellness/35.jpg": {
+"h": 679,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/36-t.jpg": {
+"h": 720,
+"w": 458
+},
+"assets/images/realizacie/wellness/36.jpg": {
+"h": 1200,
+"w": 764
+},
+"assets/images/realizacie/wellness/37-t.jpg": {
+"h": 720,
+"w": 515
+},
+"assets/images/realizacie/wellness/37.jpg": {
+"h": 1200,
+"w": 859
+},
+"assets/images/realizacie/wellness/38-t.jpg": {
+"h": 407,
+"w": 720
+},
+"assets/images/realizacie/wellness/38.jpg": {
+"h": 679,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/39-t.jpg": {
+"h": 407,
+"w": 720
+},
+"assets/images/realizacie/wellness/39.jpg": {
+"h": 679,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/40-t.jpg": {
+"h": 407,
+"w": 720
+},
+"assets/images/realizacie/wellness/40.jpg": {
+"h": 679,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/41-t.jpg": {
+"h": 407,
+"w": 720
+},
+"assets/images/realizacie/wellness/41.jpg": {
+"h": 679,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/42-t.jpg": {
+"h": 540,
+"w": 720
+},
+"assets/images/realizacie/wellness/42.jpg": {
+"h": 900,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/43-t.jpg": {
+"h": 540,
+"w": 720
+},
+"assets/images/realizacie/wellness/43.jpg": {
+"h": 900,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/44-t.jpg": {
+"h": 479,
+"w": 720
+},
+"assets/images/realizacie/wellness/44.jpg": {
+"h": 798,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/45-t.jpg": {
+"h": 720,
+"w": 479
+},
+"assets/images/realizacie/wellness/45.jpg": {
+"h": 1200,
+"w": 798
+},
+"assets/images/realizacie/wellness/46-t.jpg": {
+"h": 405,
+"w": 720
+},
+"assets/images/realizacie/wellness/46.jpg": {
+"h": 675,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/47-t.jpg": {
+"h": 405,
+"w": 720
+},
+"assets/images/realizacie/wellness/47.jpg": {
+"h": 675,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/48-t.jpg": {
+"h": 405,
+"w": 720
+},
+"assets/images/realizacie/wellness/48.jpg": {
+"h": 900,
+"m": 800,
+"w": 1600
+},
+"assets/images/realizacie/wellness/49-t.jpg": {
+"h": 246,
+"w": 720
+},
+"assets/images/realizacie/wellness/49.jpg": {
+"h": 547,
+"m": 800,
+"w": 1600
+},
+"assets/images/realizacie/wellness/50-t.jpg": {
+"h": 488,
+"w": 720
+},
+"assets/images/realizacie/wellness/50.jpg": {
+"h": 1085,
+"m": 800,
+"w": 1600
+},
+"assets/images/realizacie/wellness/51-t.jpg": {
+"h": 424,
+"w": 720
+},
+"assets/images/realizacie/wellness/51.jpg": {
+"h": 706,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/52-t.jpg": {
+"h": 435,
+"w": 720
+},
+"assets/images/realizacie/wellness/52.jpg": {
+"h": 967,
+"m": 800,
+"w": 1600
+},
+"assets/images/realizacie/wellness/53-t.jpg": {
+"h": 532,
+"w": 720
+},
+"assets/images/realizacie/wellness/53.jpg": {
+"h": 886,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/54-t.jpg": {
+"h": 655,
+"w": 720
+},
+"assets/images/realizacie/wellness/54.jpg": {
+"h": 1091,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/55-t.jpg": {
+"h": 318,
+"w": 720
+},
+"assets/images/realizacie/wellness/55.jpg": {
+"h": 706,
+"m": 800,
+"w": 1600
+},
+"assets/images/realizacie/wellness/56-t.jpg": {
+"h": 720,
+"w": 482
+},
+"assets/images/realizacie/wellness/56.jpg": {
+"h": 1200,
+"w": 803
+},
+"assets/images/realizacie/wellness/57-t.jpg": {
+"h": 720,
+"w": 456
+},
+"assets/images/realizacie/wellness/57.jpg": {
+"h": 1200,
+"w": 760
+},
+"assets/images/realizacie/wellness/58-t.jpg": {
+"h": 720,
+"w": 529
+},
+"assets/images/realizacie/wellness/58.jpg": {
+"h": 1200,
+"w": 881
+},
+"assets/images/realizacie/wellness/59-t.jpg": {
+"h": 655,
+"w": 720
+},
+"assets/images/realizacie/wellness/59.jpg": {
+"h": 1091,
+"m": 800,
+"w": 1200
+},
+"assets/images/realizacie/wellness/60-t.jpg": {
+"h": 293,
+"w": 720
+},
+"assets/images/realizacie/wellness/60.jpg": {
+"h": 652,
+"m": 800,
+"w": 1600
+},
+"assets/images/realizacie/wellness/61-t.jpg": {
+"h": 393,
+"w": 720
+},
+"assets/images/realizacie/wellness/61.jpg": {
+"h": 874,
+"m": 800,
+"w": 1600
+},
+"assets/images/sauny/finska.jpg": {
+"h": 933,
+"m": 800,
+"w": 1400
+},
+"assets/images/sauny/hero.jpg": {
+"h": 1100,
+"m": 800,
+"w": 2400
+},
+"assets/images/sauny/infra.jpg": {
+"h": 875,
+"m": 800,
+"w": 1400
+},
+"assets/images/sauny/luxusne.jpg": {
+"h": 933,
+"m": 800,
+"w": 1400
+},
+"assets/images/sauny/parna.jpg": {
+"h": 933,
+"m": 800,
+"w": 1400
+},
+"assets/images/sauny/realizacie.jpg": {
+"h": 1000,
+"m": 800,
+"w": 2400
+},
+"assets/images/virivky/hero.jpg": {
+"h": 720,
+"m": 800,
+"w": 1920
+},
+"assets/images/virivky/komercne.jpg": {
+"h": 587,
+"w": 880
+},
+"assets/images/virivky/pas.jpg": {
+"h": 1100,
+"m": 800,
+"w": 2400
+},
+"assets/images/virivky/ponuka.jpg": {
+"h": 604,
+"w": 900
+},
+"assets/images/virivky/realizacie/realizacia-1.jpg": {
+"h": 720,
+"w": 960
+},
+"assets/images/virivky/realizacie/realizacia-2.jpg": {
+"h": 583,
+"m": 800,
+"w": 1024
+},
+"assets/images/virivky/realizacie/realizacia-3.jpg": {
+"h": 675,
+"w": 900
+},
+"assets/images/virivky/realizacie/realizacia-4.jpg": {
+"h": 675,
+"w": 900
+},
+"assets/images/virivky/realizacie/realizacia-5.jpg": {
+"h": 675,
+"w": 900
+},
+"assets/images/virivky/realizacie/realizacia-6.jpg": {
+"h": 599,
+"w": 799
+},
+"assets/images/virivky/realizacie/realizacia-7.jpg": {
+"h": 675,
+"w": 900
+},
+"assets/images/virivky/sanus.jpg": {
+"h": 931,
+"m": 800,
+"w": 1400
+},
+"assets/images/wellness/hero.jpg": {
+"h": 684,
+"m": 800,
+"w": 2000
+},
+"assets/images/wellness/realizacie/realizacia-1.jpg": {
+"h": 1182,
+"w": 1000
+},
+"assets/images/wellness/realizacie/realizacia-2.jpg": {
+"h": 634,
+"w": 1000
+},
+"assets/images/wellness/realizacie/realizacia-3.jpg": {
+"h": 662,
+"w": 1000
+},
+"assets/images/wellness/realizacie/realizacia-4.jpg": {
+"h": 1000,
+"w": 612
+},
+"assets/images/wellness/realizacie/realizacia-5.jpg": {
+"h": 678,
+"w": 1000
+},
+"assets/images/wellness/realizacie/realizacia-6.jpg": {
+"h": 909,
+"w": 1000
+},
+"assets/images/wellness/vizualizacie/vizualizacia-1.jpg": {
+"h": 618,
+"m": 800,
+"w": 1144
+},
+"assets/images/wellness/vizualizacie/vizualizacia-2.jpg": {
+"h": 618,
+"m": 800,
+"w": 1144
+},
+"assets/images/wellness/vizualizacie/vizualizacia-3.jpg": {
+"h": 564,
+"w": 988
+},
+"assets/images/wellness/vizualizacie/vizualizacia-4.jpg": {
+"h": 686,
+"m": 800,
+"w": 1200
+}
+}

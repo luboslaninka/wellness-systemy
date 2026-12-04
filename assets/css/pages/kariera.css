@@ -1,0 +1,46 @@
+/* Kariéra a detaily pozícií – prefix .kr-, ostatné zo shared/subpage.css */
+
+/* Graf obratu – väčší stĺpec pre graf */
+.kariera-page .kr-rast .sp-band-inner{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(40px,5vw,80px)}
+.kariera-page .kr-graf img{aspect-ratio:auto;object-fit:contain;background:#fff;padding:clamp(12px,1.4vw,20px)}
+.kariera-page .kr-sign{font-family:var(--heading);font-size:22px;color:#0b2540!important}
+
+/* Karty pozícií – rovnaký vzhľad ako biele karty na Wellness */
+.kariera-page .kr-cards{list-style:none;margin:0 auto;padding:0;max-width:var(--sub-content);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(44px,4vw,56px) clamp(36px,3.4vw,48px)}
+.kariera-page .kr-card{position:relative;isolation:isolate;display:flex;margin:0 16px 16px 0}
+.kariera-page .kr-card-frame{inset:16px -16px -16px 16px}
+.kariera-page .kr-card-in{position:relative;display:flex;flex-direction:column;width:100%;overflow:hidden;background:#fff;border-radius:12px;box-shadow:0 2px 6px rgba(7,30,56,.06),0 18px 40px rgba(7,30,56,.12)}
+.kariera-page .kr-card-photo{display:block;aspect-ratio:16/9;overflow:hidden}
+.kariera-page .kr-card-photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.65,.3,1)}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.kariera-page .kr-card:hover .kr-card-photo img{transform:scale(1.04)}}
+.kariera-page .kr-card-body{display:flex;flex-direction:column;flex:1;padding:clamp(24px,2.2vw,32px)}
+.kariera-page .kr-card h3{margin:0;font-family:var(--heading);font-weight:400;font-size:24px;line-height:1.15;letter-spacing:-.01em;color:#0b2540}
+.kariera-page .kr-card h3 a:hover{color:var(--sub-cta)}
+.kariera-page .kr-card p{margin-top:12px;font-size:16px;line-height:1.6;color:#3d5266}
+.kariera-page .kr-card .sp-actions{margin-top:auto;padding-top:24px}
+
+/* Detail pozície */
+.kariera-page .kr-hero{min-height:clamp(380px,38vw,480px)}
+.kariera-page .kr-back{margin-bottom:18px;font-size:15px}
+.kariera-page .kr-back a{color:rgba(246,242,234,.85);border-bottom:1px solid rgba(218,159,85,.7);padding-bottom:2px}
+.kariera-page .kr-back a:hover{color:#fff}
+.kariera-page .kr-detail-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,400px);gap:clamp(40px,5vw,88px);align-items:start;max-width:var(--sub-content);margin:0 auto}
+.kariera-page .kr-main>p{margin-top:16px;font-size:17px;line-height:1.7;color:#3d5266}
+.kariera-page .kr-main>p:first-child{margin-top:0;font-size:19px;color:#0b2540}
+.kariera-page .kr-main h2{margin-top:clamp(44px,4vw,60px);font-family:var(--heading);font-weight:400;font-size:clamp(28px,2.4vw,38px);line-height:1.1;letter-spacing:-.02em;color:#0b2540}
+.kariera-page .kr-main h2:after{content:'';display:block;width:52px;height:1px;margin-top:18px;background:var(--stone)}
+.kariera-page .kr-main h3{margin:28px 0 0;font-family:var(--heading);font-weight:400;font-size:21px;color:#0b2540}
+.kariera-page .kr-main h3+p{margin-top:8px}
+.kariera-page .kr-main .kr-list li{font-size:16.5px}
+.kariera-page .kr-aside{position:sticky;top:24px;isolation:isolate;padding:clamp(32px,3vw,44px) clamp(28px,2.6vw,40px);color:#f6f2ea;background:#08233d;border-radius:12px;box-shadow:0 24px 48px -12px rgba(0,8,20,.45)}
+.kariera-page .kr-aside .kr-frame{inset:10px;border-radius:8px}
+.kariera-page .kr-aside h2{position:relative;font-family:var(--heading);font-weight:400;font-size:30px;line-height:1.1;color:#f6f2ea}
+.kariera-page .kr-aside h2:after{content:'';display:block;width:44px;height:1px;margin-top:16px;background:var(--stone);opacity:.7}
+.kariera-page .kr-aside p{position:relative;margin-top:16px;font-size:15.5px;line-height:1.65;color:rgba(246,242,234,.82)}
+.kariera-page .kr-aside .sp-actions{position:relative;margin-top:28px}
+.kariera-page .kr-aside .kr-mail{font-size:14.5px;color:rgba(246,242,234,.65)}
+.kariera-page .kr-aside .kr-mail a{color:#e3c27a;border-bottom:1px solid rgba(227,194,122,.4)}
+
+@media(max-width:1100px){.kariera-page .kr-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.kariera-page .kr-rast .sp-band-inner{grid-template-columns:1fr}.kariera-page .kr-detail-inner{grid-template-columns:1fr}.kariera-page .kr-aside{position:relative;top:0}}
+@media(max-width:640px){.kariera-page .kr-cards{grid-template-columns:1fr}}
