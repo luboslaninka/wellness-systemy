@@ -7,7 +7,7 @@
 
 ## Obsah
 
-Podľa https://wellness-systemy.sk/realizacie/ a galérií galeria-bazeny/sauny/wellness: hero, štyri galérie (Bazény 37, Vírivky 8, Sauny 32, Wellness projekty 61), 8 fotiek viditeľných a tlačidlo „Zobraziť všetky“, prehliadač cez celú obrazovku (šípky, klávesnica, potiahnutie, Esc), výzva „Zaujali vás naše projekty?“ na Kontakty. Galéria víriviek na pôvodnom webe je prázdna (nefunkčný Instagram), preto sú použité fotky realizácií z podstránky Vírivky. Instagram sekcia vynechaná.
+Podľa https://wellness-systemy.sk/realizacie/ a galérií galeria-bazeny/sauny/wellness: hero, štyri galérie (hero = fotka z panelu Komplexné riešenia na homepage; Bazény 37, Vírivky 8, Sauny 32, Wellness projekty 61), 4 fotky viditeľné a tlačidlo „Zobraziť všetky“, prehliadač cez celú obrazovku (šípky, klávesnica, potiahnutie, Esc), výzva „Zaujali vás naše projekty?“ na Kontakty. Galéria víriviek na pôvodnom webe je prázdna (nefunkčný Instagram), preto sú použité fotky realizácií z podstránky Vírivky. Instagram sekcia vynechaná.
 
 ## Súbory
 

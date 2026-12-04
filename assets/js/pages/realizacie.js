@@ -2,7 +2,7 @@
 (function () {
   document.querySelectorAll('.rz-toggle').forEach(function (btn) {
     var list = btn.closest('section').querySelector('.rz-grid');
-    var extra = Array.prototype.slice.call(list.querySelectorAll('li')).slice(8);
+    var extra = Array.prototype.slice.call(list.querySelectorAll('li')).slice(4);
     btn.addEventListener('click', function () {
       var open = btn.getAttribute('aria-expanded') === 'true';
       extra.forEach(function (li) { li.hidden = open; });
