@@ -14,3 +14,5 @@ Riešenia na mieru → Bazény, Sauny, Wellness; Produkty → IronWell, IronPool
 - `src/partials/shared/header.html`, `assets/js/shared/navigation.js`
 - nový `assets/css/shared/nav.css`, pripojený vo všetkých `src/pages/**/index.html`
 - `assets/images/shared/nav/*.jpg` (náhľady 160 × 160)
+
+- Desktop panel v sklenenom štýle (backdrop-filter blur). Kvôli tomu odstránený `view-transition-name` z `.header` v `base.css` – ten bránil rozmazaniu pozadia; hlavička sa pri prechode stránok teraz prelína spolu s obsahom.
