@@ -1,0 +1,42 @@
+/* Rozbaľovacie podmenu v hlavnej navigácii (Riešenia na mieru, Produkty) */
+.nav-item{position:relative;display:flex;align-items:center;gap:4px}
+.sub-toggle{display:grid;place-items:center;width:22px;height:22px;padding:0;border:0;background:none;color:inherit;cursor:pointer;opacity:.8;transition:transform .3s,opacity .2s}
+.sub-toggle svg{width:14px;height:14px;stroke-width:1.8}
+.nav-item:hover .sub-toggle,.nav-item.is-sub-open .sub-toggle{opacity:1}
+.nav-sub{position:absolute;z-index:20;top:100%;left:-24px;padding-top:18px;visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .28s ease,transform .32s cubic-bezier(.2,.65,.3,1),visibility 0s linear .32s;pointer-events:none}
+.nav-sub-panel{position:relative;isolation:isolate;width:340px;padding:12px;background:#08233d;border-radius:14px;box-shadow:0 2px 6px rgba(0,8,20,.25),0 28px 56px -12px rgba(0,8,20,.6)}
+.nav-sub-panel:before{content:'';position:absolute;top:-6px;left:46px;width:12px;height:12px;background:#08233d;transform:rotate(45deg);border-radius:2px}
+.nav-sub-frame{position:absolute;inset:6px;border-radius:10px;pointer-events:none;border:1px solid rgba(212,175,98,.55)}
+@supports ((mask-composite:exclude) or (-webkit-mask-composite:xor)){
+ .nav-sub-frame{border:0}
+ .nav-sub-frame:before{content:'';position:absolute;inset:0;padding:1.5px;border-radius:inherit;background:linear-gradient(135deg,#80602b 0%,#c29543 13%,#f5df9d 27%,#b18435 40%,#e8c875 57%,#fff0bc 68%,#a77a2e 83%,#dcb969 100%);opacity:.85;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+}
+.nav-sub ul{position:relative;list-style:none;margin:0;padding:6px;display:grid;gap:2px}
+.navigation .nav-sub a{display:flex;align-items:center;gap:14px;padding:10px 12px;border-radius:10px;color:#f6f2ea;transition:background .2s}
+.navigation .nav-sub a:after{display:none}
+.nav-sub img{flex:none;width:48px;height:48px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px rgba(227,194,122,.45)}
+.nav-sub a span{display:grid;gap:2px;min-width:0}
+.nav-sub strong{font-family:var(--heading);font-weight:400;font-size:18px;line-height:1.15;color:#f6f2ea;transition:color .2s}
+.nav-sub small{font-size:13px;line-height:1.35;color:rgba(246,242,234,.66)}
+.navigation .nav-sub a:hover,.navigation .nav-sub a:focus-visible{background:rgba(255,255,255,.06)}
+.navigation .nav-sub a:hover strong,.navigation .nav-sub a:focus-visible strong{color:#e3c27a}
+.navigation .nav-sub a:focus-visible{outline:2px solid #e3c27a;outline-offset:-2px}
+@media(min-width:761px){
+ .nav-item:hover .nav-sub,.nav-item.is-sub-open .nav-sub,.nav-item:focus-within .nav-sub{visibility:visible;opacity:1;transform:none;pointer-events:auto;transition-delay:0s}
+ .nav-item:hover .sub-toggle,.nav-item.is-sub-open .sub-toggle{transform:rotate(180deg)}
+}
+@media(min-width:761px){.nav-item.is-dismissed .nav-sub{visibility:hidden;opacity:0;transform:translateY(-8px);pointer-events:none}.nav-item.is-dismissed .sub-toggle{transform:none}}
+@media(prefers-reduced-motion:reduce){.nav-sub{transition:none}}
+@media(max-width:760px){
+ .nav-item{flex-wrap:wrap;width:100%;gap:0}
+ .nav-item .nav-parent{flex:1}
+ .sub-toggle{width:40px;height:32px}
+ .nav-item.is-sub-open .sub-toggle{transform:rotate(180deg)}
+ .nav-sub{position:static;display:none;width:100%;padding:12px 0 0;visibility:visible;opacity:1;transform:none;pointer-events:auto;transition:none}
+ .nav-item.is-sub-open .nav-sub{display:block}
+ .nav-sub-panel{width:auto;padding:4px 0 4px 14px;background:none;box-shadow:none;border-left:1px solid rgba(227,194,122,.5);border-radius:0}
+ .nav-sub-panel:before,.nav-sub-frame,.nav-sub img,.nav-sub small{display:none}
+ .nav-sub ul{padding:0;gap:14px}
+ .navigation .nav-sub a{padding:0;border-radius:0}
+ .nav-sub strong{font-family:inherit;font-size:16px}
+}
