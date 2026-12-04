@@ -1,0 +1,36 @@
+/* Podstránka Realizácie – galérie a prehliadač fotiek (prefix .rz-) */
+
+.realizacie-page .rz-section{scroll-margin-top:24px}
+.realizacie-page .rz-grid{list-style:none;margin:0 auto;padding:0;max-width:var(--sub-content);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,1.6vw,24px)}
+.realizacie-page .rz-grid li[hidden]{display:none}
+.realizacie-page .rz-grid a{display:block;position:relative;aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:#dfe3e8;box-shadow:0 2px 6px rgba(7,30,56,.06),0 18px 40px rgba(7,30,56,.12)}
+.realizacie-page .rz-grid img{display:block;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.65,.3,1)}
+.realizacie-page .rz-grid a:after{content:'';position:absolute;inset:0;background:rgba(2,14,28,0);transition:background .4s}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .realizacie-page .rz-grid a:hover img{transform:scale(1.05)}
+ .realizacie-page .rz-grid a:hover:after{background:rgba(2,14,28,.12)}
+}
+.realizacie-page .rz-grid a:focus-visible{outline:2px solid var(--sub-cta);outline-offset:4px}
+.realizacie-page .rz-toggle{cursor:pointer;font-family:inherit}
+.realizacie-page .rz-cta .sp-section-head{margin-bottom:0}
+.realizacie-page .rz-cta h2{max-width:760px;margin:0 auto}
+
+@media(max-width:1100px){.realizacie-page .rz-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.realizacie-page .rz-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.realizacie-page .rz-grid a{border-radius:8px}}
+
+/* Prehliadač fotiek */
+.rz-lightbox{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:rgba(2,10,20,.94);color:#f6f2ea;overflow:hidden}
+.rz-lightbox::backdrop{background:rgba(2,10,20,.94)}
+.rz-lightbox[open]{display:grid;grid-template-rows:auto 1fr auto}
+.rz-lb-top{display:flex;align-items:center;justify-content:space-between;padding:18px clamp(16px,3vw,32px);font-size:15px;color:rgba(246,242,234,.75)}
+.rz-lb-title{font-family:var(--heading);font-size:20px;color:#f6f2ea;margin-right:14px}
+.rz-lb-stage{position:relative;display:flex;align-items:center;justify-content:center;min-height:0;padding:0 clamp(12px,7vw,96px);touch-action:pan-y}
+.rz-lb-stage img{display:block;max-width:100%;max-height:100%;object-fit:contain;border-radius:6px;box-shadow:0 30px 80px rgba(0,0,0,.5);user-select:none;-webkit-user-drag:none}
+.rz-lb-btn{display:grid;place-items:center;width:52px;height:52px;padding:0;border:1px solid rgba(243,239,231,.25);border-radius:50%;background:rgba(255,255,255,.06);color:#f6f2ea;cursor:pointer;transition:background .25s,border-color .25s}
+.rz-lb-btn:hover{background:var(--sub-cta);border-color:var(--sub-cta-border)}
+.rz-lb-btn svg{width:22px;height:22px;stroke-width:1.6}
+.rz-lb-prev,.rz-lb-next{position:absolute;top:50%;transform:translateY(-50%)}
+.rz-lb-prev{left:clamp(10px,2vw,28px)}
+.rz-lb-next{right:clamp(10px,2vw,28px)}
+.rz-lb-bottom{height:clamp(16px,3vw,32px)}
+@media(max-width:700px){.rz-lb-prev,.rz-lb-next{top:auto;bottom:-8px;transform:none;width:46px;height:46px}.rz-lb-stage{padding-bottom:56px}.rz-lb-bottom{height:24px}}
